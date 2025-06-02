@@ -3,7 +3,7 @@ name = "genixpdf"
 authors = [
     { name = "genix", email = "genix@frappe.com"}
 ]
-description = "genixpdf"
+description = "This application generates PDF versions of invoices."
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

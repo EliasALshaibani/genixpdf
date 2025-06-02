@@ -1,7 +1,7 @@
 app_name = "genixpdf"
 app_title = "genixpdf"
 app_publisher = "genix"
-app_description = "genixpdf"
+app_description = "This application generates PDF versions of invoices."
 app_email = "genix@frappe.com"
 app_license = "mit"
 

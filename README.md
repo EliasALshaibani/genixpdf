@@ -1,6 +1,6 @@
 ### genixpdf
 
-genixpdf
+This application generates PDF versions of invoices.
 
 ### Installation
 
