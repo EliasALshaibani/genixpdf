@@ -5,6 +5,12 @@ app_description = "This application generates PDF versions of invoices."
 app_email = "genix@frappe.com"
 app_license = "mit"
 
+
+app_include_js = [
+    "/assets/genixpdf/lib/jspdf.umd.min.js",
+    "/assets/genixpdf/lib/html2canvas.min.js"
+]
+app_include_js = "/assets/genixpdf/js/global_pdf_button.js"
 # Apps
 # ------------------
 
