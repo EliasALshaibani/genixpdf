@@ -8,7 +8,7 @@
 
 **GenixPDF** is a custom ERPNext app that solves common PDF generation problems in Frappe and provides a modern, reliable alternative.
 
-By default, Frappe يعتمد على wkhtmltopdf، which can cause rendering and dependency issues.  
+By default, Frappe relies on wkhtmltopdf, which can cause rendering and dependency issues.  
 GenixPDF eliminates these limitations and gives you full control over your PDF output.
 
 ---
@@ -36,7 +36,7 @@ GenixPDF eliminates these limitations and gives you full control over your PDF o
 GenixPDF includes a **custom DocType** that allows you to:
 
 - Show or hide the PDF button in any DocType  
-- Select where the button appears (Sales Invoice, Sales Order, etc.)  
+- Select where the button appears (e.g., Sales Invoice, Sales Order)  
 - Control behavior without writing code  
 
 ---
